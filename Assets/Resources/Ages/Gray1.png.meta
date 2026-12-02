@@ -1,0 +1,612 @@
+fileFormatVersion: 2
+guid: 00000001aa11bb22cc33dd44ee55ff66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4163231657680843600
+    second: Amy_0
+  - first:
+      213: -2869393983840959100
+    second: Amy_1
+  - first:
+      213: 816208411430593929
+    second: Amy_2
+  - first:
+      213: 552533341091182728
+    second: Amy_3
+  - first:
+      213: 2406626770447448961
+    second: Amy_4
+  - first:
+      213: 1330419593822699235
+    second: Amy_5
+  - first:
+      213: -1264258134486739234
+    second: Amy_6
+  - first:
+      213: 1152835724396988061
+    second: Amy_7
+  - first:
+      213: -2195330867122728561
+    second: Amy_8
+  - first:
+      213: 8203607011977045793
+    second: Amy_9
+  - first:
+      213: 8317934795591835797
+    second: Amy_10
+  - first:
+      213: -818453451606821729
+    second: Amy_11
+  - first:
+      213: 7679726584564480465
+    second: Amy_12
+  - first:
+      213: -1605490596952867714
+    second: Amy_13
+  - first:
+      213: -8443213203800179640
+    second: Amy_14
+  - first:
+      213: 2569771924116761795
+    second: Amy_15
+  - first:
+      213: 3972664215815370934
+    second: Amy_16
+  - first:
+      213: 5196385569898339155
+    second: Amy_17
+  - first:
+      213: -7691863502786660412
+    second: Amy_18
+  - first:
+      213: -3043844908980616874
+    second: Amy_19
+  - first:
+      213: -6272821053545336381
+    second: Amy_20
+  - first:
+      213: 7211714978554059359
+    second: Amy_21
+  - first:
+      213: 8283153193810187240
+    second: Amy_22
+  - first:
+      213: -9055501529855908453
+    second: Amy_23
+  - first:
+      213: 4355594456097757094
+    second: Amy_24
+  - first:
+      213: 5448789649084850011
+    second: Amy_25
+  - first:
+      213: 8598408693404566732
+    second: Amy_26
+  - first:
+      213: 2659330090359568010
+    second: Amy_27
+  - first:
+      213: -3413714412013119898
+    second: Amy_28
+  - first:
+      213: -2808057675367706082
+    second: Amy_29
+  - first:
+      213: -307342814386996472
+    second: Amy_30
+  - first:
+      213: -5842207206698576039
+    second: Amy_31
+  - first:
+      213: 5214331620716870405
+    second: Amy_32
+  - first:
+      213: 5239420610489089266
+    second: Amy_33
+  - first:
+      213: -8455682385394628404
+    second: Amy_34
+  - first:
+      213: -2130513845192421353
+    second: Amy_35
+  - first:
+      213: 4942076447093454224
+    second: amy_run_0
+  - first:
+      213: -5149654665634137053
+    second: amy_run_1
+  - first:
+      213: 6730021184050195949
+    second: amy_run_2
+  - first:
+      213: 7929588796601823142
+    second: amy_run_3
+  - first:
+      213: 5293511937974258153
+    second: amy_run_4
+  - first:
+      213: -1089687405481265854
+    second: amy_run_5
+  - first:
+      213: 5870645287690545950
+    second: amy_run_6
+  - first:
+      213: -2013849152898790498
+    second: amy_run_7
+  - first:
+      213: -3368445359475018008
+    second: amy_idle_0
+  - first:
+      213: 876970240720965326
+    second: amy_idle_1
+  - first:
+      213: 2923246209443789751
+    second: amy_idle_2
+  - first:
+      213: -8371183769984618650
+    second: amy_idle_3
+  - first:
+      213: -9038300769099966291
+    second: amy_jump_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: amy_run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09574d92858c59440800000000000000
+      internalID: 4942076447093454224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cb1fa9d50c888b0800000000000000
+      internalID: -5149654665634137053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded6a261c96d56d50800000000000000
+      internalID: 6730021184050195949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af6e5c6ffe8b0e60800000000000000
+      internalID: 7929588796601823142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9ce35bf05567940800000000000000
+      internalID: 5293511937974258153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24572100417a0e0f0800000000000000
+      internalID: -1089687405481265854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bad1ff8c8b87150800000000000000
+      internalID: 5870645287690545950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_run_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b0f328dde5d04e0800000000000000
+      internalID: -2013849152898790498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_idle_0
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6bd27dac0e041d0800000000000000
+      internalID: -3368445359475018008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_idle_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece03cc99cf9b2c00800000000000000
+      internalID: 876970240720965326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb77e080f4719820800000000000000
+      internalID: 2923246209443789751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f2d80b6b493db80800000000000000
+      internalID: -8371183769984618650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: amy_jump_0
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da818a46651819280800000000000000
+      internalID: -9038300769099966291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amy_0: -4163231657680843600
+      Amy_1: -2869393983840959100
+      Amy_10: 8317934795591835797
+      Amy_11: -818453451606821729
+      Amy_12: 7679726584564480465
+      Amy_13: -1605490596952867714
+      Amy_14: -8443213203800179640
+      Amy_15: 2569771924116761795
+      Amy_16: 3972664215815370934
+      Amy_17: 5196385569898339155
+      Amy_18: -7691863502786660412
+      Amy_19: -3043844908980616874
+      Amy_2: 816208411430593929
+      Amy_20: -6272821053545336381
+      Amy_21: 7211714978554059359
+      Amy_22: 8283153193810187240
+      Amy_23: -9055501529855908453
+      Amy_24: 4355594456097757094
+      Amy_25: 5448789649084850011
+      Amy_26: 8598408693404566732
+      Amy_27: 2659330090359568010
+      Amy_28: -3413714412013119898
+      Amy_29: -2808057675367706082
+      Amy_3: 552533341091182728
+      Amy_30: -307342814386996472
+      Amy_31: -5842207206698576039
+      Amy_32: 5214331620716870405
+      Amy_33: 5239420610489089266
+      Amy_34: -8455682385394628404
+      Amy_35: -2130513845192421353
+      Amy_4: 2406626770447448961
+      Amy_5: 1330419593822699235
+      Amy_6: -1264258134486739234
+      Amy_7: 1152835724396988061
+      Amy_8: -2195330867122728561
+      Amy_9: 8203607011977045793
+      amy_idle_0: -3368445359475018008
+      amy_idle_1: 876970240720965326
+      amy_idle_2: 2923246209443789751
+      amy_idle_3: -8371183769984618650
+      amy_jump_0: -9038300769099966291
+      amy_run_0: 4942076447093454224
+      amy_run_1: -5149654665634137053
+      amy_run_2: 6730021184050195949
+      amy_run_3: 7929588796601823142
+      amy_run_4: 5293511937974258153
+      amy_run_5: -1089687405481265854
+      amy_run_6: 5870645287690545950
+      amy_run_7: -2013849152898790498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
